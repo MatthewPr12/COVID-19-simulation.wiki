@@ -1,5 +1,6 @@
 
-Conclusion
+##Conclusion
+
 Our model for simulating and analyzing epidemic evolution represents the simplified society.
 That is a two-dimensional array for the plane with people inside it (with the probability that we need)
 
@@ -11,7 +12,8 @@ diagnostic testing for preventing the spread of infections.
 The improved version of that model can also help in reaching the decisions for the pandemic cases in the future.
 
 
-References 
+##References 
+
 1. The World Health Report 2013. Available online: https://www.who.int/publications/i/item/9789240690837 (accessed on 20 October 2020). 
 2. Andrews, J.R.; Basu, S. Transmission dynamics and control of cholera in Haiti: An epidemic model. Lancet 2011, 377, 1248–1255. [CrossRef] 
 3. Cooper, B.S.; Lipsitch, M. The analysis of hospital infection data using hidden Markov models. Biostatistics 2004, 5, 223–237. [CrossRef] [PubMed] 
