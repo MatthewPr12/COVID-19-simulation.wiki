@@ -75,4 +75,3 @@ Black - dead (D)
 Yellow -  asymptomatic (Ia)
 Green - recovered (R)
 
-# States changing
