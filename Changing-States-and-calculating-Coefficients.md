@@ -25,12 +25,19 @@ related to the self-isolation proportion at time t. (C -  daily confirmed)
 ## Individualities:
 
 S - susceptible individuals
+
 Si - self-isolated individuals
+
 I - infected people (not confirmed)
+
 Ia - asymptomatic patients
+
 C - confirmed individual
+
 R - isolated
+
 H - hospitalized individual
+
 
 Hospitalized (H) individuals after treatment could be cured and have antibodies and become recovered (R), 
 also, they can just die (D). 
@@ -39,13 +46,21 @@ also, they can just die (D).
 
 # Coefficients:
 P - the possibility to transform from susceptible to infected (depends on  individuals’ immunity and neighbors)
+
 pa - the possibility of becoming an asymptomatic patient.
+
 T1 - incubation period (infected individual may infect others)
+
 T2 - period between confirmation and hospitalization
+
 U - confirmed individuals who get hospitalized.
+
 T3 - period between hospitalization and recovery
+
 k - hospitalized patients that are becoming terminal. 
+
 q - self-isolated among susceptible individuals(just to control the process)
+
 
 We create the society with n2 cells ( each may contain one individual or be empty), the state of the each person is represented in the different colors:
 
