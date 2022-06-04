@@ -1,10 +1,9 @@
-Heterogeneity
+# Heterogeneity
 Immunity difference: A = fgender × fage  where the coefficients that depend on the gender and the age are previously defined in tables based on the investigations.
  
 Neighbors  of X(i, j): N:  identical for each and corresponds to the infection risk ( influenced by the current local environment, and parallel computing is exerted on every cell simultaneously.)
  
 Possibility of being infected: 
-
 
 
 P - probability of X(i, j) be infected by X(m, n).
@@ -20,10 +19,10 @@ q - people’s compliance with restrictions: qt = 0.7 − 0.1(Ct+1 − Ct)/(Ct 0
 (Ct+1 − Ct)/Ct - increase of confirmed numbers at time t + 1, 
 related to the self-isolation proportion at time t. (C -  daily confirmed)
 
-Individual States
+# Individual States
 
 
-Individualities:
+## Individualities:
 
 S - susceptible individuals
 Si - self-isolated individuals
@@ -38,7 +37,7 @@ also, they can just die (D).
 
 
 
-Coefficients:
+# Coefficients:
 P - the possibility to transform from susceptible to infected (depends on  individuals’ immunity and neighbors)
 pa - the possibility of becoming an asymptomatic patient.
 T1 - incubation period (infected individual may infect others)
@@ -61,4 +60,4 @@ Black - dead (D)
 Yellow -  asymptomatic (Ia)
 Green - recovered (R)
 
-States changing
+# States changing
