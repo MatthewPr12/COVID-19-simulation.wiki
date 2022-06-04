@@ -11,6 +11,7 @@ N:  identical for each and corresponds to the infection risk ( influenced by the
  
 ### Possibility of being infected: 
 
+https://lh3.googleusercontent.com/-XxC5L_m6gEc5RAGuwDSnbckXS-b9yvlxdCyqOfUCpKAj9oLuInS27HneeMYBAI5GBcruw=s170
 
 P - probability of X(i, j) be infected by X(m, n).
 
