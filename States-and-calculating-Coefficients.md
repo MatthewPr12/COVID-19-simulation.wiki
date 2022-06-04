@@ -1,20 +1,26 @@
 # Heterogeneity
-Immunity difference: A = fgender × fage  where the coefficients that depend on the gender and the age are previously defined in tables based on the investigations.
+
+### Immunity difference: A = fgender × fage  where the coefficients that depend on the gender and the age are previously defined in tables based on the investigations.
  
-Neighbors  of X(i, j): N:  identical for each and corresponds to the infection risk ( influenced by the current local environment, and parallel computing is exerted on every cell simultaneously.)
+### Neighbors  of X(i, j): N:  identical for each and corresponds to the infection risk ( influenced by the current local environment, and parallel computing is exerted on every cell simultaneously.)
+
  
-Possibility of being infected: 
+### Possibility of being infected: 
 
 
-P - probability of X(i, j) be infected by X(m, n).
+P - ### probability of X(i, j) be infected by X(m, n).
+
 We divide the neighbors into two categories (by their distance): √2 or 1(higher probability to be infected) away from X(i, j).: 
- P = (r × (1 − A(i, j)))^(½) 
+
+ P = (r × (1 − A(i, j)))^(½)
 
 r -  infectivity of X(m, n) to X(i, j). 
 
-pa - probability of becoming an asymptomatic - infected individual (from table)
 
-q - people’s compliance with restrictions: qt = 0.7 − 0.1(Ct+1 − Ct)/(Ct 0.025)
+pa - ### probability of becoming an asymptomatic - infected individual (from table)
+
+
+q - ### people’s compliance with restrictions: qt = 0.7 − 0.1(Ct+1 − Ct)/(Ct 0.025)
  (qt - proportion of people who take effective prevention measures at time t)
 (Ct+1 − Ct)/Ct - increase of confirmed numbers at time t + 1, 
 related to the self-isolation proportion at time t. (C -  daily confirmed)
