@@ -1,15 +1,12 @@
 
 # Conclusion
 
-Our model for simulating and analyzing epidemic evolution represents the simplified society.
-That is a two-dimensional array for the plane with people inside it (with the probability that we need)
-
-Heterogeneity for each human is calculated depending on his  parameters (sex ratio, age structure, individual immunity, incubation and treatment period…). 
+Our model for simulating and analyzing epidemic evolution represents the simplified society and the spreading of a disease.
+The society is a two-dimensional array for the plane with people inside it (with the probability that we need).
+Some people are ill from the beginning and we can observe how the virus can spread in the close space, where people can be infected, they can die or recover, isolate themselves. Each person has his own coefficient of immunity - heterogeneity , that is calculated depending on his  parameters (sex ratio, age structure, individual immunity, incubation and treatment period…)  so it is really close to the real case but without moving people, so the speed of the spreading is far more slower. 
 
 Using that model we can show how important could be self-isolation and 
-diagnostic testing for preventing the spread of infections.
-
-The improved version of that model can also help in reaching the decisions for the pandemic cases in the future.
+diagnostic testing for preventing the spread of infections. Improved version of that model can also help in reaching the decisions for the pandemic cases in the future.
 
 
 # References 
