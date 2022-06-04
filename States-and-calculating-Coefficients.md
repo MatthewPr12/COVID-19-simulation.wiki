@@ -1,4 +1,4 @@
-# Heterogeneity
+![](https://www.mdpi.com/processes/processes-09-00055/article_deploy/html/images/processes-09-00055-g001.png)# Heterogeneity
 
 ### Immunity difference: 
 
