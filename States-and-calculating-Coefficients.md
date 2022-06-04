@@ -1,8 +1,12 @@
 # Heterogeneity
 
-### Immunity difference: A = fgender × fage  where the coefficients that depend on the gender and the age are previously defined in tables based on the investigations.
+### Immunity difference: 
+
+A = fgender × fage  where the coefficients that depend on the gender and the age are previously defined in tables based on the investigations.
  
-### Neighbors  of X(i, j): N:  identical for each and corresponds to the infection risk ( influenced by the current local environment, and parallel computing is exerted on every cell simultaneously.)
+### Neighbors  of X(i, j): 
+
+N:  identical for each and corresponds to the infection risk ( influenced by the current local environment, and parallel computing is exerted on every cell simultaneously.)
 
  
 ### Possibility of being infected: 
