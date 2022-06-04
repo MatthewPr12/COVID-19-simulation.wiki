@@ -8,7 +8,7 @@
 ### Possibility of being infected: 
 
 
-P - ### probability of X(i, j) be infected by X(m, n).
+P - probability of X(i, j) be infected by X(m, n).
 
 We divide the neighbors into two categories (by their distance): √2 or 1(higher probability to be infected) away from X(i, j).: 
 
@@ -17,12 +17,15 @@ We divide the neighbors into two categories (by their distance): √2 or 1(highe
 r -  infectivity of X(m, n) to X(i, j). 
 
 
-pa - ### probability of becoming an asymptomatic - infected individual (from table)
+pa - probability of becoming an asymptomatic - infected individual (from table)
 
 
-q - ### people’s compliance with restrictions: qt = 0.7 − 0.1(Ct+1 − Ct)/(Ct 0.025)
+q - people’s compliance with restrictions: qt = 0.7 − 0.1(Ct+1 − Ct)/(Ct 0.025)
+
  (qt - proportion of people who take effective prevention measures at time t)
+
 (Ct+1 − Ct)/Ct - increase of confirmed numbers at time t + 1, 
+
 related to the self-isolation proportion at time t. (C -  daily confirmed)
 
 # Individual States
