@@ -2,9 +2,9 @@
 
 We create the society with n2 cells ( each may contain one individual or be empty), the state of the each person is represented in the different colors:
 
-White - uninfected (S)
+White - empty positions (S)
 
-Gray - empty positions (N)
+Gray - uninfected (N)
 
 Blue - self-isolated (Si)
 
@@ -12,12 +12,10 @@ Yellow - infected (I)
 
 Red - confirmed(C)
 
-Broun - recovered(R)
-
 Orange - hospitalized (H)
 
 Black - dead (D)
 
-Yellow - asymptomatic (Ia)
+Purple - asymptomatic (Ia)
 
 Green - recovered (R)
