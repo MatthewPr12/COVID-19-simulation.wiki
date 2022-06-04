@@ -4,18 +4,18 @@ We create the society with n2 cells ( each may contain one individual or be empt
 
 White - empty positions (S)
 
-Gray - uninfected (N)
+Grey - susceptible (N)
 
 Blue - self-isolated (Si)
 
-Yellow - infected (I)
+Red - infected (I)
 
-Red - confirmed(C)
+Purple - confirmed(C)
 
 Orange - hospitalized (H)
 
 Black - dead (D)
 
-Purple - asymptomatic (Ia)
+Yellow - asymptomatic (Ia)
 
 Green - recovered (R)
